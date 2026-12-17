@@ -18,6 +18,8 @@ Two modems are a link with distance and depth in every reply. Four or more, with
 
 ## Start here
 
+- **The overview:** [www.acquatag.com](https://www.acquatag.com): the modems, the positioning set, the lids and the prices.
+- **How it works:** [Technology](https://www.acquatag.com/technology.html): the architecture, the signal chain, the link figures, how distance and position are computed, and the interfaces.
 - **Try it in your browser:** [the AcquaTag Workbench alpha demo](https://workbench.acquatag.com/?demo=1&from=github-org): virtual modems, without an account.
 - **Talk to a modem:** [AT command reference](https://www.acquatag.com/at-reference.html): ping, send data, distance and depth, settings, error codes.
 - **Build your own lid:** [the open lid interface](https://www.acquatag.com/lids.html): USB, 5 V and 3.3 V, four GPIOs or a 3.3 V UART.
